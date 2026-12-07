@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process'
-import { cpSync, mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs'
+import { cpSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
@@ -33,9 +33,6 @@ const NAMES = [
 ]
 
 const PACKAGE = 'packages/reference-data'
-const constantsFiles = readdirSync(`${PACKAGE}/src/constants`).filter((file) =>
-  file.endsWith('.js')
-)
 
 // Node loads a copy from outside the repository through `main`, as a service
 // does, so the package cannot lean on a file or a dependency of the library
@@ -70,12 +67,5 @@ describe('index', () => {
   it('exports the reference data names, and no other', () => {
     expect(namesInNode()).toEqual(NAMES)
     expect(Object.keys(referenceData).sort()).toEqual(NAMES)
-  })
-
-  // The library keeps its own copy of each file until it depends on this package
-  it.each(constantsFiles)('holds the same %s as the library', (file) => {
-    expect(readFileSync(`${PACKAGE}/src/constants/${file}`, 'utf8')).toBe(
-      readFileSync(`src/constants/${file}`, 'utf8')
-    )
   })
 })

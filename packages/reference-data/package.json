@@ -1,6 +1,6 @@
 {
   "name": "@defra/waste-movement-reference-data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reference data for the Waste Movement services: waste codes, value lists, regexes and their lookup helpers",
   "repository": {
     "url": "https://github.com/DEFRA/waste-movement-utils"

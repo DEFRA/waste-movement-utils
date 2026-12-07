@@ -1,15 +1,21 @@
 {
   "name": "@defra/waste-movement-utils",
-  "version": "1.24.3",
+  "version": "1.25.0",
   "description": "waste-movement-utils",
   "repository": {
     "url": "https://github.com/DEFRA/waste-movement-utils"
   },
   "main": "src/index.js",
+  "files": [
+    "src"
+  ],
   "type": "module",
   "engines": {
     "node": ">=22"
   },
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
     "test": "node --no-experimental-require-module ./node_modules/jest/bin/jest.js --coverage --verbose --runInBand",
     "test:watch": "node --no-experimental-require-module ./node_modules/jest/bin/jest.js --watch",
@@ -35,6 +41,7 @@
     "uuid": "^14.0.0"
   },
   "dependencies": {
+    "@defra/waste-movement-reference-data": "1.0.1",
     "@hapi/basic": "^7.0.2",
     "joi": "^18.2.9"
   },

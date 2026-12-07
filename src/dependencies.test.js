@@ -23,4 +23,13 @@ describe('dependencies', () => {
       new Set(importedPackages)
     )
   })
+
+  // A release of the library has to point at the package code it was tested with
+  it('pin the reference data package at the version in this repository', () => {
+    const { version } = JSON.parse(
+      readFileSync('packages/reference-data/package.json', 'utf8')
+    )
+
+    expect(dependencies['@defra/waste-movement-reference-data']).toBe(version)
+  })
 })
