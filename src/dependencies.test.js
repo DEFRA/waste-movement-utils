@@ -25,11 +25,15 @@ describe('dependencies', () => {
   })
 
   // A release of the library has to point at the package code it was tested with
-  it('pin the reference data package at the version in this repository', () => {
-    const { version } = JSON.parse(
-      readFileSync('packages/reference-data/package.json', 'utf8')
+  it.each(
+    readdirSync('packages', { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => entry.name)
+  )('pin the %s package at the version in this repository', (folder) => {
+    const { name, version } = JSON.parse(
+      readFileSync(join('packages', folder, 'package.json'), 'utf8')
     )
 
-    expect(dependencies['@defra/waste-movement-reference-data']).toBe(version)
+    expect(dependencies[name]).toBe(version)
   })
 })
