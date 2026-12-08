@@ -1,0 +1,21 @@
+{
+  "name": "@defra/waste-movement-platform",
+  "version": "1.0.0",
+  "description": "Service plumbing for the Waste Movement services: basic auth, env vars, backoff options, metrics and audit types, and a MongoDB helper for tests",
+  "repository": {
+    "url": "https://github.com/DEFRA/waste-movement-utils"
+  },
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Defra DDTS",
+  "license": "OGL-UK-3.0",
+  "dependencies": {
+    "@hapi/basic": "^7.0.2"
+  }
+}
