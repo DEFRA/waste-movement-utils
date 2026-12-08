@@ -32,4 +32,12 @@ describe('dependencies', () => {
 
     expect(dependencies['@defra/waste-movement-reference-data']).toBe(version)
   })
+
+  it('pin the API errors package at the version in this repository', () => {
+    const { version } = JSON.parse(
+      readFileSync('packages/api-errors/package.json', 'utf8')
+    )
+
+    expect(dependencies['@defra/waste-movement-api-errors']).toBe(version)
+  })
 })

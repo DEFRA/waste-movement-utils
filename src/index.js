@@ -1,9 +1,9 @@
+export * from '@defra/waste-movement-api-errors'
 export * from '@defra/waste-movement-reference-data'
 
 export * from './constants/audit-logger.js'
 export * from './constants/bulk-response-status.js'
 export * from './constants/exponential-backoff.js'
-export * from './constants/http-status-codes.js'
 export * from './constants/metric-names.js'
 export * from './constants/production-approval-tests.js'
 export * from './constants/validation-error-categories.js'
@@ -37,4 +37,3 @@ export * from './helpers/log-opensearch-metrics.js'
 export * from './helpers/log-six-digit-eas-authorisation-number.js'
 
 export * from './plugins/basic-auth.js'
-export * from './plugins/format-error-response.js'

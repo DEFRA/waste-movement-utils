@@ -1,6 +1,6 @@
 {
   "name": "@defra/waste-movement-utils",
-  "version": "1.25.0",
+  "version": "1.26.0",
   "description": "waste-movement-utils",
   "repository": {
     "url": "https://github.com/DEFRA/waste-movement-utils"
@@ -41,6 +41,7 @@
     "uuid": "^14.0.0"
   },
   "dependencies": {
+    "@defra/waste-movement-api-errors": "1.0.0",
     "@defra/waste-movement-reference-data": "1.0.1",
     "@hapi/basic": "^7.0.2",
     "joi": "^18.2.9"
