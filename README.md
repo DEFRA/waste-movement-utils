@@ -20,7 +20,7 @@ npm install
 
 ## Using it in a service
 
-The library depends on `@defra/waste-movement-reference-data` at an exact version and re-exports it. A service whose Jest config names this library in `transformIgnorePatterns` adds that package's name beside it. A service whose `.npmrc` sets `min-release-age` adds `min-release-age-exclude[]=@defra/waste-movement-reference-data`, or a release of the library that pins a newer version of the package does not install until that version is old enough.
+The library depends on `@defra/waste-movement-reference-data` and `@defra/waste-movement-platform` at exact versions and re-exports them. A service whose Jest config names this library in `transformIgnorePatterns` adds both packages' names beside it. A service whose `.npmrc` sets `min-release-age` adds `min-release-age-exclude[]=@defra/waste-movement-reference-data` and `min-release-age-exclude[]=@defra/waste-movement-platform`, or a release of the library that pins a newer version of a package does not install until that version is old enough.
 
 ## Development
 

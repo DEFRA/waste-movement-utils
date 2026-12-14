@@ -1,4 +1,4 @@
-import { METRIC_NAMES } from '../constants/metric-names.js'
+import { METRIC_NAMES } from '@defra/waste-movement-platform'
 import { SCOTLAND_EAS_SIX_DIGIT_SITE_AUTHORISATION_NUMBER_REGEX } from '@defra/waste-movement-reference-data'
 
 /**

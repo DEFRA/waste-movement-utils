@@ -1,10 +1,8 @@
 export * from '@defra/waste-movement-reference-data'
+export * from '@defra/waste-movement-platform'
 
-export * from './constants/audit-logger.js'
 export * from './constants/bulk-response-status.js'
-export * from './constants/exponential-backoff.js'
 export * from './constants/http-status-codes.js'
-export * from './constants/metric-names.js'
 export * from './constants/production-approval-tests.js'
 export * from './constants/validation-error-categories.js'
 export * from './constants/validation-error-messages.js'
@@ -19,7 +17,6 @@ export * from './schemas/weight.js'
 export * from './schemas/production-approval-tests.js'
 export * from './schemas/movement.js'
 
-export * from './test/create-test-mongo-db.js'
 export * from './test/data/carrier-registration-numbers.js'
 export * from './test/data/production-approval-tests.js'
 export * from './test/utils/createMovementRequest.js'
@@ -32,9 +29,6 @@ export * from './test/common/pops-and-hazardous-components/pops-and-hazardous-co
 export * from './validation-warnings/validation-warnings.js'
 
 export * from './helpers/validation-error-formatter.js'
-export * from './helpers/env-vars.js'
-export * from './helpers/log-opensearch-metrics.js'
 export * from './helpers/log-six-digit-eas-authorisation-number.js'
 
-export * from './plugins/basic-auth.js'
 export * from './plugins/format-error-response.js'
