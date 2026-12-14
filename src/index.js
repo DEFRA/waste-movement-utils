@@ -2,7 +2,6 @@ export * from '@defra/waste-movement-reference-data'
 export * from '@defra/waste-movement-platform'
 
 export * from './constants/bulk-response-status.js'
-export * from './constants/http-status-codes.js'
 export * from './constants/production-approval-tests.js'
 export * from './constants/validation-error-categories.js'
 export * from './constants/validation-error-messages.js'
@@ -30,5 +29,3 @@ export * from './validation-warnings/validation-warnings.js'
 
 export * from './helpers/validation-error-formatter.js'
 export * from './helpers/log-six-digit-eas-authorisation-number.js'
-
-export * from './plugins/format-error-response.js'

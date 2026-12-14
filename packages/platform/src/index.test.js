@@ -14,10 +14,13 @@ import * as platform from './index.js'
 
 const NAMES = [
   'AUDIT_LOGGER_TYPE',
+  'ERROR_TYPE',
+  'HTTP_STATUS',
   'METRIC_NAMES',
   'backoffOptions',
   'basicAuth',
   'createTestMongoDb',
+  'formatErrorToRFC9457Response',
   'getEnvVars',
   'isValidMetricName',
   'logOpenSearchMetrics'
