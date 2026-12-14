@@ -342,6 +342,18 @@ describe('Receiver Validation', () => {
       [
         'EAS/R/1172829',
         TEST_DATA.AUTHORISATION_NUMBERS.INVALID.SCOTLAND_EAS_CARRIER_PREFIX
+      ],
+      [
+        'WML 07/61 LN/13/02/A',
+        TEST_DATA.AUTHORISATION_NUMBERS.INVALID.NI_COMBINED_A_SHORT_NUMBERS
+      ],
+      [
+        'WML 92/153 LN/34/556/CM/V2',
+        TEST_DATA.AUTHORISATION_NUMBERS.INVALID.NI_COMBINED_CM_WITH_VERSION
+      ],
+      [
+        'WML 92/173 LN/34/556/B',
+        TEST_DATA.AUTHORISATION_NUMBERS.INVALID.NI_COMBINED_UNKNOWN_SUFFIX
       ]
     ])('rejects %s format', (formatExample, testDataValue) => {
       test(`invalidates ${formatExample}`, () => {
@@ -383,6 +395,10 @@ describe('Receiver Validation', () => {
       [
         'LN/13/02/M/V2',
         TEST_DATA.AUTHORISATION_NUMBERS.INVALID.NI_LN_WITH_SUFFIXES_ALONE
+      ],
+      [
+        'LN/34/556/A',
+        TEST_DATA.AUTHORISATION_NUMBERS.INVALID.NI_LN_WITH_A_ALONE
       ],
       ['PAC/2014/WCL001', TEST_DATA.AUTHORISATION_NUMBERS.INVALID.NI_PAC_ALONE]
     ])('rejects NI standalone format: %s', (formatExample, testDataValue) => {

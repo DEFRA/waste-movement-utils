@@ -53,7 +53,9 @@ export const TEST_DATA = {
       NI_WPPC_WITH_VERSION: 'WPPC 12/34/V2',
       NI_COMBINED: 'WML 07/61 LN/13/02/M/V2',
       NI_COMBINED_NO_SUFFIX: 'WML 07/61 LN/13/02',
-      NI_COMBINED_PAC: 'WML 04/38 PAC/2014/WCL001'
+      NI_COMBINED_PAC: 'WML 04/38 PAC/2014/WCL001',
+      NI_COMBINED_A: 'WML 92/173 LN/34/556/A',
+      NI_COMBINED_CM: 'WML 92/153 LN/34/556/CM'
     },
     // Invalid formats from acceptance criteria
     INVALID: {
@@ -66,11 +68,16 @@ export const TEST_DATA = {
       SCOTLAND_EAS_8_DIGITS: 'EAS/P/12345678',
       SCOTLAND_EAS_WITH_SUFFIX: 'EAS/P/1172829/99',
       SCOTLAND_EAS_CARRIER_PREFIX: 'EAS/R/1172829',
+      // NI WML + LN with A or CM takes WML 99/999 LN/99/999 exactly, and nothing after A or CM
+      NI_COMBINED_A_SHORT_NUMBERS: 'WML 07/61 LN/13/02/A',
+      NI_COMBINED_CM_WITH_VERSION: 'WML 92/153 LN/34/556/CM/V2',
+      NI_COMBINED_UNKNOWN_SUFFIX: 'WML 92/173 LN/34/556/B',
       // NI standalone formats (must be combined with WML reference)
       NI_WML_ALONE: 'WML 07/61',
       NI_WML_TRANSFER_ALONE: 'WML 19/36/T',
       NI_LN_ALONE: 'LN/13/02',
       NI_LN_WITH_SUFFIXES_ALONE: 'LN/13/02/M/V2',
+      NI_LN_WITH_A_ALONE: 'LN/34/556/A',
       NI_PAC_ALONE: 'PAC/2014/WCL001'
     }
   },
