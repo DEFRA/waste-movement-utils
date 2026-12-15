@@ -74,6 +74,8 @@ const NI_SITE_AUTHORISATION_NUMBER_REGEXES = [
   /^WPPC \d{2}\/\d{2}\/V\d+$/i, // WPPC 99/99/V# (with version)
   // WML, LN, and PAC formats are only valid when combined (see below)
   /^WML \d{2}\/\d+(\/T)? LN\/\d{2}\/\d+(\/([MTCN]|V\d+))*$/i, // Combined WML + LN formats (suffixes optional)
+  /^WML \d{2}\/\d{3} LN\/\d{2}\/\d{3}\/A$/i, // WML 99/999 LN/99/999/A
+  /^WML \d{2}\/\d{3} LN\/\d{2}\/\d{3}\/CM$/i, // WML 99/999 LN/99/999/CM
   /^WML \d{2}\/\d+ PAC\/\d{4}\/WCL\d{3}$/i // Combined WML + PAC formats
 ]
 
