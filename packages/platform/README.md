@@ -1,6 +1,14 @@
 # Waste Movement Platform
 
-Service plumbing for the Waste Movement services. It holds the basic-auth plugin, the env-var helper, the backoff options, the metric names and their OpenSearch logging helper, the audit logger types, and `createTestMongoDb`, a MongoDB helper for tests that takes `MongoClient` and `MongoMemoryReplSet` from its caller rather than importing them. Its one dependency is `@hapi/basic`.
+Service plumbing for the Waste Movement services: what each of their Hapi services needs to run. Validation stays in `@defra/waste-movement-utils`, and the codes it checks against in `@defra/waste-movement-reference-data`. This package holds:
+
+- the basic-auth plugin
+- `formatErrorToRFC9457Response`, the plugin that writes error responses as RFC 9457 problem details, with `HTTP_STATUS`, the status codes, and `ERROR_TYPE`, the error types a response names
+- the env-var helper and the backoff options
+- the metric names and their OpenSearch logging helper, and the audit logger types
+- `createTestMongoDb`, a MongoDB helper for tests that takes `MongoClient` and `MongoMemoryReplSet` from its caller rather than importing them
+
+Its one dependency is `@hapi/basic`.
 
 ## Installation
 
