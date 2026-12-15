@@ -1,7 +1,7 @@
 {
   "name": "@defra/waste-movement-platform",
-  "version": "1.0.0",
-  "description": "Service plumbing for the Waste Movement services: basic auth, env vars, backoff options, metrics and audit types, and a MongoDB helper for tests",
+  "version": "1.1.0",
+  "description": "Service plumbing for the Waste Movement services: basic auth, RFC 9457 error responses with their HTTP status codes and error types, env vars, backoff options, metrics and audit types, and a MongoDB helper for tests",
   "repository": {
     "url": "https://github.com/DEFRA/waste-movement-utils"
   },
