@@ -4,10 +4,10 @@ import { CONSIGNMENT_ERRORS } from '../constants/validation-error-messages.js'
 
 // Consignment note code formats, e.g.
 // CJTILE/A0001 or CJ123E/A0001
-// SA1234567
+// SA123456, SB1234567 or SC12345678
 // DA1234567
 const EA_NRW_PATTERN = /^[A-Za-z0-9]{2,}\/[A-Za-z0-9]{5}[A-Za-z]?$/
-const SEPA_PATTERN = /^S[ABC]\d{7}$/
+const SEPA_PATTERN = /^S[ABC]\d{6,8}$/
 const NIEA_PATTERN = /^D[ABC]\d{7}$/
 
 export function hasHazardousEwcCodes(payload) {

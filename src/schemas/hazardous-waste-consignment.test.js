@@ -214,6 +214,38 @@ describe('Hazardous Waste Consignment Note Code rules', () => {
     expect(error.details[0].type).toBe('InvalidFormat.consignmentCode')
   })
 
+  it.each([
+    ['six', 'SA123456'],
+    ['seven', 'SB1234567'],
+    ['eight', 'SC12345678']
+  ])('Accept SEPA consignment code with %s digits (%s)', (_digits, code) => {
+    const payload = buildBasePayload()
+    payload.wasteItems[0].ewcCodes = ['030104'] // hazardous
+    payload.hazardousWasteConsignmentCode = code
+
+    const { error } = receiveMovementRequestSchema.validate(payload)
+    expect(error).toBeUndefined()
+  })
+
+  it.each([
+    ['five', 'SA12345'],
+    ['nine', 'SA123456789']
+  ])(
+    'Reject SEPA consignment code with %s digits (%s) and name the 6, 7 or 8 digit format',
+    (_digits, code) => {
+      const payload = buildBasePayload()
+      payload.wasteItems[0].ewcCodes = ['030104'] // hazardous
+      payload.hazardousWasteConsignmentCode = code
+
+      const { error } = receiveMovementRequestSchema.validate(payload)
+      expect(error).toBeDefined()
+      expect(error.details[0].type).toBe('InvalidFormat.consignmentCode')
+      expect(error.message).toContain(
+        'SEPA (SA|SB|SC followed by 6, 7 or 8 digits)'
+      )
+    }
+  )
+
   it('Require consignment note code for a hazardous EWC code the EU added from 9 December 2026', () => {
     const payload = buildBasePayload()
     payload.wasteItems[0].ewcCodes = ['160607'] // hazardous
